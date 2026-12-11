@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Nom du jeu</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="navbar bg-base-200">
+      <div class="flex-1">
+        <a href="./index.html"><img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" /></a>
+      </div>
+      <ul class="menu menu-horizontal">
+        <li><a href="./index.html">Accueil</a></li>
+        <li><a href="./jeu.html">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <label class="swap swap-rotate mx-2">
+        <input type="checkbox" class="theme-controller" value="light" />
+        <span class="swap-off">🌙</span>
+        <span class="swap-on">☀️</span>
+      </label>
+      <button id="btn-son" class="btn btn-ghost" aria-pressed="true">🔊</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- contenu de la page -->
+  </main>
+
+  <footer class="footer footer-center bg-base-200 p-4 text-sm">
+    <p>Projet étudiant réalisé par Aline.<br />
+    Techniques d'intégration multimédia, Collège Montmorency.<br />
+    Non affilié aux titulaires des droits.</p>
+  </footer>
+</body>
+</html>
