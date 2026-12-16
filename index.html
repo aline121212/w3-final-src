@@ -7,49 +7,126 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>Épelle ou Tomate</title>
   <script type="module" src="/src/main.js"></script>
+  <script type="module" src="/src/main.js"></script>
 </head>
 
 <body>
-<header>
-  <div class="navbar bg-base-200">
-    <!--logo-->
-    <div class="flex-1">
-      <a href="./index.html">
-        <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
-      </a>
+  <header>
+    <div class="navbar bg-base-200">
+      <div class="flex-1">
+        <a href="./index.html">
+          <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
+        </a>
+      </div>
+
+
+      <ul class="menu menu-horizontal">
+        <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
+        <li><a href="./jeu.html">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+
+      <input type="checkbox" value="light" class="toggle theme-controller mx-2" aria-label="Changer le thème" />
+
+      <!--volume-->
+      <label class="swap">
+        <input type="checkbox" aria-label="Activer ou couper le son" />
+
+        <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+          <path
+            d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+        </svg>
+
+        <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
+          viewBox="0 0 24 24">
+          <path
+            d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+        </svg>
+      </label>
+
+
+    </div>
+  </header>
+  <main>
+
+<!--heros-->
+<section class="grid grid-cols-1 md:grid-cols-2 items-center gap-8 min-h-[75vh]w-full max-w-none px-6 md:px-12 py-20">
+    
+    <div class="flex flex-col items-start text-left">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-8">Épelle ou Tomate</h1>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="./jeu.html" class="btn btn-primary btn-xl">Jouer</a>
+            <a href="./contact.html" class="btn btn-xl">Contact</a>
+        </div>
+
     </div>
 
-    
-    <ul class="menu menu-horizontal">
-      <li><a href="./index.html" class="menu-active" aria-current="page">Accueil</a></li>
-      <li><a href="./jeu.html">Le jeu</a></li>
-      <li><a href="./contact.html">Contact</a></li>
-    </ul>
+    <div class="flex items-center justify-end ">
+        <img src="/src/assets/images/tomate.svg" alt="image du jeu" class="w-full max-w-2xl object-contain"/>
+    </div>
 
-    <!--theme-->
-   <input type="checkbox" value="light" class="toggle theme-controller mx-2" aria-label="Changer le thème" />
+</section> 
 
-    <!--volume-->
-    <label class="swap">
-      <input type="checkbox" aria-label="Activer ou couper le son" />
+<!--galerie-->
+<section class="py-20 px-8 max-w-8xl mx-auto">
+  <h2 class="text-5xl font-bold text-center mb-12">Galerie</h2>
 
-      <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-        <path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
-      </svg>
-
-      <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-        <path d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
-      </svg>
-    </label>
+  <div id="galerie" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <a href="./captures/capture1.webp" data-pswp-width="1920" data-pswp-height="1080">
+      <img src="./captures/capture1.webp" alt="Un joueur épelle un mot sur scène" loading="lazy" class="rounded-box w-full">
+    </a>
+    <a href="./captures/capture3.webp" data-pswp-width="1920" data-pswp-height="1080">
+      <img src="./captures/capture3.webp" alt="Capture du jeu" loading="lazy" class="rounded-box w-full">
+    </a>
+    <a href="./captures/capture2.webp" data-pswp-width="1920" data-pswp-height="1080">
+      <img src="./captures/capture2.webp" alt="Capture du jeu" loading="lazy" class="rounded-box w-full">
+    </a>
   </div>
-</header>
+</section>
 
-  <main>
-    <!-- contenu de la page -->
+<!--cards-->
+<section class="py-20 px-8">
+<img src="./src/assets/images/tomate.svg" alt="" class="tomate-gauche">
+  <h2 class="text-5xl font-bold text-center mb-12">Lancement</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+
+<div class="card bg-base-100 image-full shadow-lg h-[350px] transition-all duration-300 hover:scale-101 hover:shadow-2xl">
+  <figure>
+    <img
+      src="/src/assets/images/jeux.svg"
+      alt="Image de présentation"
+      class="w-full h-full object-cover"
+    />
+  </figure>
+
+  <div class="card-body relative z-10 flex flex-col justify-center items-center text-center gap-4 p-20">
+    <h3 class="text-3xl font-bold">Date de sortie</h3>
+    <p class="text-4xl font-extrabold">10 décembre 2026</p>
+  </div>
+ </div>
+   
+    <div class="card bg-base-100 image-full shadow-lg h-[350px] transition-all duration-300 hover:scale-101 hover:shadow-2xl">
+      <figure>
+        <img
+          src="/src/assets/images/jeux.svg"
+          alt="Plateformes de jeu"
+          class="w-full h-full object-cover"
+        />
+      </figure>
+
+      <div class="card-body relative z-10 flex flex-col justify-center items-center text-center gap-4 p-20">
+        <h3 class="text-3xl font-bold">Plateformes</h3>
+        <p class="text-4xl font-extrabold">itch.io sur PC !</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
   </main>
 
-  <footer class="footer footer-center bg-base-200 p-4 text-sm">
-    <p>Projet étudiant réalisé par Aline.<br />
+  <footer class="footer footer-center bg-base-200 p-4 text-sm"><p>Projet étudiant réalisé par Aline.<br />
       Techniques d'intégration multimédia, Collège Montmorency.<br />
       Non affilié aux titulaires des droits.</p>
   </footer>
