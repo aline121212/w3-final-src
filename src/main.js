@@ -1,3 +1,5 @@
 import './style.css'
 import '@fontsource/luckiest-guy'
-import './gsap.js'
+import { gsapAnimations } from './gsap.js'
+
+gsapAnimations()
