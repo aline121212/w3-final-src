@@ -10,90 +10,94 @@
 </head>
 
 <body>
-<header>
-  <div class="navbar bg-base-200">
-    <!--logo-->
-    <div class="flex-1">
-      <a href="./index.html">
-        <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
-      </a>
-    </div>
+  <header>
+    <div class="navbar bg-base-200">
+      <!--logo-->
+      <div class="flex-1">
+        <a href="./index.html">
+          <img src="/src/assets/images/logo.svg" alt="Logo du jeu" class="h-10" />
+        </a>
+      </div>
 
-    
-    <ul class="menu menu-horizontal">
-      <li><a href="./index.html">Accueil</a></li>
-      <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
-      <li><a href="./contact.html">Contact</a></li>
-    </ul>
 
-    <!--theme-->
-   <input type="checkbox" value="light" class="toggle theme-controller mx-2" aria-label="Changer le thème" />
+      <ul class="menu menu-horizontal">
+        <li><a href="./index.html">Accueil</a></li>
+        <li><a href="./jeu.html" class="menu-active" aria-current="page">Le jeu</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
 
-    <!--volume-->
-    <label class="swap">
-      <audio id="musique" src="/src/assets/audio/03.mp3" loop></audio>
+      <!--theme-->
+      <input type="checkbox" value="light" class="toggle theme-controller mx-2" aria-label="Changer le thème" />
 
+      <!--volume-->
+      <label class="swap">
+        <audio id="musique" src="/src/assets/audio/03.mp3" loop></audio>
         <input type="checkbox" id="btn-son" aria-label="Activer ou couper le son" />
-      <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-        <path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
-      </svg>
 
-      <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
-        <path d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
-      </svg>
-    </label>
-  </div>
-</header>
+        <svg class="fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+          <path id="icone-son"
+            d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+          <defs>
+            <path id="forme-muet"
+              d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+            <path id="forme-son"
+              d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+          </defs>
+        </svg>
+      </label>
+
+    </div>
+  </header>
 
 
   <main class="relative isolate overflow-hidden px-6 py-12">
-  <img src="/src/assets/images/tomate.svg" alt="" class="absolute -left-39 -bottom-20 w-136 -z-10">
-  <img src="/src/assets/images/tomate.svg" alt="" class="absolute -right-32 bottom-100 w-136 -z-10 rotate-324">
 
-  <div class="max-w-3xl mx-auto flex flex-col gap-12">
+    <img src="/src/assets/images/tomate.svg" alt="" class="absolute -left-39 -bottom-20 w-136 -z-10">
+    <img src="/src/assets/images/tomate.svg" alt="" class="absolute -right-32 bottom-100 w-136 -z-10 rotate-324">
+ <!--cartes-->
+    <div class="max-w-3xl mx-auto flex flex-col gap-12">
 
-<section>
-      <h1 class="text-5xl font-extrabold text-center mb-4">Le concept du jeu</h1>
-      <p class="text-center text-lg ">tu dois écrire correctement les mots avant que le temps ne s'écoule.</p>
-</section>
+      <section>
+        <h1 class="text-5xl font-extrabold text-center mb-4">Le concept du jeu</h1>
+        <p class="text-center text-lg ">tu dois écrire correctement les mots avant que le temps ne s'écoule.</p>
+      </section>
 
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-16"> 
-<section class="card bg-base-200 shadow-lg">
-  <div class="card-body">
-    <h2 class="card-title text-3xl">Le parcours du jeu</h2>
-    <p class="text-base pt-4">Épelle les mots, passe au niveau suivant avec un défis!</p>
-  </div>
-</section>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+        <section class="card bg-base-200 shadow-lg">
+          <div class="card-body">
+            <h2 class="card-title text-3xl">Le parcours du jeu</h2>
+            <p class="text-base pt-4">Épelle les mots, passe au niveau suivant avec un défis!</p>
+          </div>
+        </section>
 
-<section class="card bg-base-200 shadow-lg">
-  <div class="card-body">
-    <h2 class="card-title text-3xl">Les contrôles</h2>
-    <ul class="text-base space-y-2 pt-4">
-      <li> Taper une lettre : clavier</li>
-      <li>Réécouter : bouton « Répéter »</li>
-      <li>Accents : à taper au clavier</li>
-    </ul>
-  </div>
-</section>
-</div>
-
-    <section>
-      <h2 class="text-3xl font-bold mb-4">Le trajet du jeu</h2>
-      <div class="rounded-box bg-[#FFCC96] p-4">
-        <canvas id="graphique-bulles"></canvas>
+        <section class="card bg-base-200 shadow-lg">
+          <div class="card-body">
+            <h2 class="card-title text-3xl">Les contrôles</h2>
+            <ul class="text-base space-y-2 pt-4">
+              <li> Taper une lettre : clavier</li>
+              <li>Réécouter : bouton « Répéter »</li>
+              <li>Accents : à taper au clavier</li>
+            </ul>
+          </div>
+        </section>
       </div>
-    </section>
-  </div>
 
-<video autoplay loop muted playsinline
-  class="block w-[40%] h-[40vh] object-cover mx-auto -mb-20 mt-12 opacity-70">
-  <source src="/src/assets/videos/Jeu-Demo.mp4" type="video/mp4">
-  Votre navigateur ne supporte pas la vidéo.
-</video>
+      <section>
+        <h2 class="text-3xl font-bold mb-4">Le trajet du jeu</h2>
+        <div class="rounded-box bg-[#FFCC96] p-4">
+          <canvas id="graphique-bulles"></canvas>
+        </div>
+      </section>
+    </div>
+
+    <video autoplay loop muted playsinline class="block w-[40%] h-[40vh] object-cover mx-auto -mb-20 mt-12 opacity-70">
+      <source src="/src/assets/videos/Jeu-Demo.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
 
 
-</main>
+  </main>
 
   <footer class="footer footer-center bg-base-200 p-4 text-sm">
     <p>Projet étudiant réalisé par Aline.<br />

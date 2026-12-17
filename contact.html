@@ -7,7 +7,7 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>Épelle ou Tomate - contact</title>
   <script type="module" src="/src/main.js"></script>
-  
+
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 
@@ -25,34 +25,36 @@
         <li><a href="./contact.html" class="menu-active" aria-current="page">Contact</a></li>
       </ul>
       <input type="checkbox" value="light" class="toggle theme-controller mx-2" aria-label="Changer le thème" />
-      
+
       <!--volume-->
       <label class="swap">
         <audio id="musique" src="/src/assets/audio/03.mp3" loop></audio>
-
         <input type="checkbox" id="btn-son" aria-label="Activer ou couper le son" />
-        <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
-          <path
-            d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
-        </svg>
-        <svg class="swap-off fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30"
-          viewBox="0 0 24 24">
-          <path
+
+        <svg class="fill-current" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24">
+          <path id="icone-son"
             d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+          <defs>
+            <path id="forme-muet"
+              d="M3,9H7L12,4V20L7,15H3V9M16.59,12L14,9.41L15.41,8L18,10.59L20.59,8L22,9.41L19.41,12L22,14.59L20.59,16L18,13.41L15.41,16L14,14.59L16.59,12Z" />
+            <path id="forme-son"
+              d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
+          </defs>
         </svg>
       </label>
 
-      
+
     </div>
   </header>
 
-<!-- contenu de la page -->
- <main class="relative isolate overflow-hidden min-h-[75vh]">
-    
-<img src="/src/assets/images/tomate.svg" alt="tomate left"class="absolute -left-39 -bottom-20 w-136 -z-10">
-<img src="/src/assets/images/tomate.svg" alt="tomate right" class="absolute -right-32 bottom-80 w-136 -z-10 rotate-324"> 
+  <!-- contenu de la page -->
+  <main class="relative isolate overflow-hidden min-h-[75vh]">
 
-     <h1 class="text-4xl font-extrabold justify-content text-center pt-7">Contactez moi!</h1>
+    <img src="/src/assets/images/tomate.svg" alt="tomate left" class="absolute -left-39 -bottom-20 w-136 -z-10">
+    <img src="/src/assets/images/tomate.svg" alt="tomate right"
+      class="absolute -right-32 bottom-80 w-136 -z-10 rotate-324">
+
+    <h1 class="text-4xl font-extrabold justify-content text-center pt-7">Contactez moi!</h1>
     <form id="formulaire-contact" class="flex flex-col gap-5 w-full max-w-xl mx-auto p-6">
 
       <div>
@@ -85,7 +87,7 @@
 
       <div id="retour-envoi" role="status" aria-live="polite"></div>
     </form>
-
+    <audio id="son-succes" src="src/assets/audio/success.mp3" preload="auto"></audio>
   </main>
 
   <footer class="footer footer-center bg-base-200 p-4 text-sm">

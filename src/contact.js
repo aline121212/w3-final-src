@@ -1,6 +1,7 @@
 import emailjs from "@emailjs/browser"
 
 const formulaire = document.querySelector("#formulaire-contact")
+const sonSucces = document.querySelector("#son-succes")
 
 if (formulaire) {
   emailjs.init({ publicKey: "jLlOcnDNyV0WnU402" })
@@ -26,6 +27,8 @@ if (formulaire) {
         retour.className = "alert alert-success"
         retour.textContent = "Merci ! Votre message a bien été envoyé."
         formulaire.reset()
+        sonSucces.currentTime = 0
+        sonSucces.play()
       })
       .catch(() => {
         retour.className = "alert alert-error"
