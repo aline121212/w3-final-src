@@ -95,9 +95,9 @@ body {
 .tomate-gauche {
   position: absolute;
   left: 0;
-  bottom: 10;              /* bottom of the section */
-  width: 44rem;           /* size */
-  translate: -33% 0;      /* how much is cut off on the left */
-  z-index: -1;            /* behind the text and cards */
+  bottom: 10;           
+  width: 44rem;           
+  translate: -33% 0;     
+  z-index: -1;           
   pointer-events: none;
 }
