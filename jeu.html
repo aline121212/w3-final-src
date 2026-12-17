@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <title>Nom du jeu</title>
+  <title>Épelle ou Tomate - jeu</title>
   <script type="module" src="/src/main.js"></script>
 </head>
 
@@ -31,8 +31,9 @@
 
     <!--volume-->
     <label class="swap">
-      <input type="checkbox" aria-label="Activer ou couper le son" />
+      <audio id="musique" src="/src/assets/audio/03.mp3" loop></audio>
 
+        <input type="checkbox" id="btn-son" aria-label="Activer ou couper le son" />
       <svg class="swap-on fill-current" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24">
         <path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" />
       </svg>
@@ -46,6 +47,13 @@
 
   <main>
     <!-- contenu de la page -->
+<img src="/src/assets/images/tomate.svg" alt="tomate left"class="absolute -left-39 -bottom-20 w-136 -z-10">
+<img src="/src/assets/images/tomate.svg" alt="tomate right" class="absolute -right-32 bottom-100 w-136 -z-10 rotate-324">
+
+<div class="flex justify-center items-center min-h-[27vh] px-4">
+  <iframe frameborder="0" class="max-w-full" src="https://itch.io/embed/5495918?border_width=0&amp;bg_color=FAC673&amp;fg_color=000000&amp;link_color=de303f&amp;border_color=db7512" width="550" height="165"><a href="https://alinet24.itch.io/epelle-ou-tomate">Épelle OU Tomate by AlineT24</a></iframe>
+</div>
+
   </main>
 
   <footer class="footer footer-center bg-base-200 p-4 text-sm">
